@@ -11,7 +11,8 @@ Scraping:
 - BeutifulSoup
 
 Storage:
-- Redis
+- ~~Redis~~
+- MongoDB
 
 Communication:
 - Telegram Bot
